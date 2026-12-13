@@ -5,8 +5,8 @@ Writes the DIY perfume recipe to /output/entry.txt.
 
 import os
 
-# Entry text v2 (chosen from three candidates; see notes-coco-perfume-recipe-v2.md).
-LINE = "Weekend Mademoiselle (10 ml): You need a 10 ml glass spray bottle, droppers, perfumer's alcohol (or 190-proof vodka) and fragrance/essential oils. 1) Base first, because it lasts longest: 3 patchouli (potent, so go easy), 2 vetiver, 4 vanilla, 5 white musk. 2) Heart: 6 May rose, 4 jasmine, 3 lychee — rose leads, lychee only sweetens it. 3) Top last, as citrus fades fastest: 7 Sicilian/sweet orange, 5 bergamot. Fill to the neck with alcohol (about 9 ml), cap, shake 20 seconds, rest overnight in a dark cupboard, shake again and patch-test. Twist: dip a paper strip after each layer; if patchouli already shouts, use 1 drop less next batch — you tune the dry-down before citrus can hide it. Bright orange, rosy-jasmine heart, clean musky patchouli finish."
+# Entry text v3 (variant D of four compared; see notes-coco-perfume-recipe-v3.md).
+LINE = "Morning-Citrus Mademoiselle (10 ml): You need a 10 ml glass spray bottle, droppers, perfumer's alcohol (or 190-proof vodka), and fragrance/essential oils; all counts are drops. Evening, base+heart first: 2 patchouli (potent, so restrained), 2 vetiver, 4 vanilla, 6 white musk, then 7 May rose, 4 jasmine, 2 lychee — rose leads, lychee just sweetens. Add 8 ml alcohol, leaving headroom; cap, shake 20 seconds, rest overnight in a dark cupboard. Next morning add the volatile top: 8 Sicilian/sweet orange, 5 bergamot; top up with alcohol, shake, wait 2 hours, patch-test. Delaying citrus until morning keeps the orange sparkle from going flat while the rosy heart and clean musky-patchouli dry-down meld."
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 800
