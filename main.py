@@ -5,8 +5,8 @@ Writes the DIY perfume recipe to /output/entry.txt.
 
 import os
 
-# Entry text (chosen from three candidates; see round notes).
-LINE = "Mademoiselle, At Home (10 ml spray): In a clean 10 ml glass spray bottle add the base first: 4 drops patchouli, 2 vetiver, 3 vanilla extract, 4 white-musk fragrance oil. Roll the bottle between your palms for 10 seconds. Add the heart: 6 rose (May rose if labelled), 4 jasmine, 3 lychee fragrance oil. Add the top last: 6 Sicilian/sweet orange, 5 bergamot. Top up with 9 ml perfumer's alcohol (or 190-proof vodka), cap and shake 20 seconds. Rest in a dark cupboard 48 hours, shaking once a day; patch-test before wearing. My twist: the lychee goes in before the citrus, so the fruit sweetens the rose instead of shouting over it — bright orange first, rosy heart, clean musky-patchouli dry-down."
+# Entry text v2 (chosen from three candidates; see notes-coco-perfume-recipe-v2.md).
+LINE = "Weekend Mademoiselle (10 ml): You need a 10 ml glass spray bottle, droppers, perfumer's alcohol (or 190-proof vodka) and fragrance/essential oils. 1) Base first, because it lasts longest: 3 patchouli (potent, so go easy), 2 vetiver, 4 vanilla, 5 white musk. 2) Heart: 6 May rose, 4 jasmine, 3 lychee — rose leads, lychee only sweetens it. 3) Top last, as citrus fades fastest: 7 Sicilian/sweet orange, 5 bergamot. Fill to the neck with alcohol (about 9 ml), cap, shake 20 seconds, rest overnight in a dark cupboard, shake again and patch-test. Twist: dip a paper strip after each layer; if patchouli already shouts, use 1 drop less next batch — you tune the dry-down before citrus can hide it. Bright orange, rosy-jasmine heart, clean musky patchouli finish."
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 800
